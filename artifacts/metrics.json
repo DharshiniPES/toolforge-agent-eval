@@ -1,0 +1,32 @@
+{
+  "single_shot": {
+    "tasks": 16,
+    "task_success_rate_pct": 43.75,
+    "mean_tool_f1": 0.7292,
+    "avg_steps": 1.0,
+    "tool_errors_triggered": 2,
+    "self_corrections_recovered": 0,
+    "recovery_rate_pct": 0.0,
+    "latency_p50_ms": 0.073
+  },
+  "react_no_recovery": {
+    "tasks": 16,
+    "task_success_rate_pct": 81.25,
+    "mean_tool_f1": 0.8958,
+    "avg_steps": 1.38,
+    "tool_errors_triggered": 2,
+    "self_corrections_recovered": 0,
+    "recovery_rate_pct": 0.0,
+    "latency_p50_ms": 0.084
+  },
+  "react_self_correct": {
+    "tasks": 16,
+    "task_success_rate_pct": 87.5,
+    "mean_tool_f1": 0.9375,
+    "avg_steps": 1.38,
+    "tool_errors_triggered": 2,
+    "self_corrections_recovered": 2,
+    "recovery_rate_pct": 100.0,
+    "latency_p50_ms": 0.079
+  }
+}
